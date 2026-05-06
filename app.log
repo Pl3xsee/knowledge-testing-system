@@ -1,0 +1,42 @@
+мая 06, 2026 2:09:23 PM kz.testing.dao.Database resolveDbUrl
+INFO: SQLite DB path: knowledge_testing.db
+мая 06, 2026 2:09:24 PM kz.testing.dao.Database initialize
+INFO: Дерек?ор дайындалды
+мая 06, 2026 2:09:39 PM kz.testing.dao.Database resolveDbUrl
+INFO: SQLite DB path: knowledge_testing.db
+мая 06, 2026 2:09:50 PM kz.testing.dao.Database resolveDbUrl
+INFO: SQLite DB path: knowledge_testing.db
+мая 06, 2026 2:09:58 PM kz.testing.dao.Database resolveDbUrl
+INFO: SQLite DB path: knowledge_testing.db
+мая 06, 2026 2:09:58 PM kz.testing.service.AuthService login
+INFO: Кіру: student
+мая 06, 2026 2:09:58 PM kz.testing.dao.Database resolveDbUrl
+INFO: SQLite DB path: knowledge_testing.db
+мая 06, 2026 2:09:58 PM kz.testing.dao.Database resolveDbUrl
+INFO: SQLite DB path: knowledge_testing.db
+мая 06, 2026 2:09:58 PM kz.testing.dao.Database resolveDbUrl
+INFO: SQLite DB path: knowledge_testing.db
+мая 06, 2026 2:10:21 PM kz.testing.dao.Database resolveDbUrl
+INFO: SQLite DB path: knowledge_testing.db
+мая 06, 2026 2:10:21 PM kz.testing.service.AuthService login
+INFO: Кіру: teacher
+мая 06, 2026 2:10:21 PM kz.testing.dao.Database resolveDbUrl
+INFO: SQLite DB path: knowledge_testing.db
+мая 06, 2026 2:10:21 PM kz.testing.dao.Database resolveDbUrl
+INFO: SQLite DB path: knowledge_testing.db
+мая 06, 2026 2:10:21 PM kz.testing.dao.Database resolveDbUrl
+INFO: SQLite DB path: knowledge_testing.db
+мая 06, 2026 2:10:21 PM kz.testing.dao.Database resolveDbUrl
+INFO: SQLite DB path: knowledge_testing.db
+мая 06, 2026 2:10:21 PM kz.testing.dao.Database resolveDbUrl
+INFO: SQLite DB path: knowledge_testing.db
+мая 06, 2026 2:10:21 PM kz.testing.dao.Database resolveDbUrl
+INFO: SQLite DB path: knowledge_testing.db
+мая 06, 2026 2:10:28 PM kz.testing.dao.Database resolveDbUrl
+INFO: SQLite DB path: knowledge_testing.db
+мая 06, 2026 2:10:31 PM kz.testing.dao.Database resolveDbUrl
+INFO: SQLite DB path: knowledge_testing.db
+мая 06, 2026 2:10:36 PM kz.testing.dao.Database resolveDbUrl
+INFO: SQLite DB path: knowledge_testing.db
+мая 06, 2026 2:10:36 PM kz.testing.dao.Database resolveDbUrl
+INFO: SQLite DB path: knowledge_testing.db
